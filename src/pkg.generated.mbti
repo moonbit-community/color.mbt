@@ -13,23 +13,24 @@ pub fn rgb_to_hsl(Double, Double, Double) -> (Double, Double, Double)
 // Errors
 
 // Types and methods
-type Color derive(Compare, Default, Eq, Hash, @debug.Debug)
+#derive(Compare, Default, Eq, Hash, @debug.Debug)
+type Color
 pub fn Color::alpha(Self) -> Byte
 pub fn Color::blue(Self) -> Byte
 pub fn Color::compare(Self, Self) -> Int32
 pub fn Color::default() -> Self
 pub fn Color::equal(Self, Self) -> Bool
+pub fn Color::ge(Self, Self) -> Bool
 pub fn Color::green(Self) -> Byte
+pub fn Color::gt(Self, Self) -> Bool
 pub fn Color::hash(Self) -> Int32
 pub fn Color::hash_combine(Self, Hasher) -> Unit
 pub fn Color::hsl(UInt32, UInt32, UInt32) -> Self
 pub fn Color::hsla(UInt32, UInt32, UInt32, UInt32) -> Self
+pub fn Color::le(Self, Self) -> Bool
+pub fn Color::lt(Self, Self) -> Bool
 pub fn Color::new(UInt32) -> Self
 pub fn Color::not_equal(Self, Self) -> Bool
-pub fn Color::op_ge(Self, Self) -> Bool
-pub fn Color::op_gt(Self, Self) -> Bool
-pub fn Color::op_le(Self, Self) -> Bool
-pub fn Color::op_lt(Self, Self) -> Bool
 pub fn Color::output(Self, &Logger) -> Unit
 pub fn Color::red(Self) -> Byte
 pub fn Color::rgb(Byte, Byte, Byte) -> Self
@@ -39,22 +40,23 @@ pub fn Color::to_repr(Self) -> @debug.Repr
 pub fn Color::to_string(Self) -> String
 pub impl Show for Color
 
+#derive(Compare, Default, Eq, Hash, @debug.Debug)
 pub struct HSL {
   hue : UInt32
   saturation : UInt32
   lightness : UInt32
-} derive(Compare, Default, Eq, Hash, @debug.Debug)
+}
 pub fn HSL::compare(Self, Self) -> Int32
 pub fn HSL::default() -> Self
 pub fn HSL::equal(Self, Self) -> Bool
+pub fn HSL::ge(Self, Self) -> Bool
+pub fn HSL::gt(Self, Self) -> Bool
 pub fn HSL::hash(Self) -> Int32
 pub fn HSL::hash_combine(Self, Hasher) -> Unit
+pub fn HSL::le(Self, Self) -> Bool
+pub fn HSL::lt(Self, Self) -> Bool
 pub fn HSL::new(UInt32, UInt32, UInt32) -> Self
 pub fn HSL::not_equal(Self, Self) -> Bool
-pub fn HSL::op_ge(Self, Self) -> Bool
-pub fn HSL::op_gt(Self, Self) -> Bool
-pub fn HSL::op_le(Self, Self) -> Bool
-pub fn HSL::op_lt(Self, Self) -> Bool
 pub fn HSL::output(Self, &Logger) -> Unit
 pub fn HSL::to_color(Self) -> Color
 pub fn HSL::to_hsla(Self) -> HSLA
@@ -62,23 +64,24 @@ pub fn HSL::to_repr(Self) -> @debug.Repr
 pub fn HSL::to_string(Self) -> String
 pub impl Show for HSL
 
+#derive(Compare, Default, Eq, Hash, @debug.Debug)
 pub struct HSLA {
   hue : UInt32
   saturation : UInt32
   lightness : UInt32
   alpha : UInt32
-} derive(Compare, Default, Eq, Hash, @debug.Debug)
+}
 pub fn HSLA::compare(Self, Self) -> Int32
 pub fn HSLA::default() -> Self
 pub fn HSLA::equal(Self, Self) -> Bool
+pub fn HSLA::ge(Self, Self) -> Bool
+pub fn HSLA::gt(Self, Self) -> Bool
 pub fn HSLA::hash(Self) -> Int32
 pub fn HSLA::hash_combine(Self, Hasher) -> Unit
+pub fn HSLA::le(Self, Self) -> Bool
+pub fn HSLA::lt(Self, Self) -> Bool
 pub fn HSLA::new(UInt32, UInt32, UInt32, UInt32) -> Self
 pub fn HSLA::not_equal(Self, Self) -> Bool
-pub fn HSLA::op_ge(Self, Self) -> Bool
-pub fn HSLA::op_gt(Self, Self) -> Bool
-pub fn HSLA::op_le(Self, Self) -> Bool
-pub fn HSLA::op_lt(Self, Self) -> Bool
 pub fn HSLA::output(Self, &Logger) -> Unit
 pub fn HSLA::to_color(Self) -> Color
 pub fn HSLA::to_hsl(Self) -> HSL
