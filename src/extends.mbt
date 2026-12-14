@@ -8,7 +8,7 @@ pub extend Color with Default::{default}
 pub extend Color with Eq::{not_equal, equal}
 
 ///|
-pub extend Color with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend Color with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend Color with Hash::{hash, hash_combine}
@@ -20,7 +20,7 @@ pub extend HSL with Default::{default}
 pub extend HSL with Eq::{not_equal, equal}
 
 ///|
-pub extend HSL with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend HSL with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend HSL with Hash::{hash, hash_combine}
@@ -35,7 +35,7 @@ pub extend HSLA with Default::{default}
 pub extend HSLA with Eq::{not_equal, equal}
 
 ///|
-pub extend HSLA with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend HSLA with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend HSLA with Hash::{hash, hash_combine}

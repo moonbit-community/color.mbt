@@ -1,14 +1,16 @@
 ///|
 /// RGBA color
-struct Color(UInt32) derive(Default, Eq, Compare, Hash, Debug)
+#derive(Default, Eq, Compare, Hash, Debug)
+struct Color(UInt32)
 
 ///|
 /// HSL color
+#derive(Default, Eq, Compare, Hash, Debug)
 pub struct HSL {
   hue : UInt32
   saturation : UInt32
   lightness : UInt32
-} derive(Default, Eq, Compare, Hash, Debug)
+}
 
 ///|
 pub impl Show for HSL with fn output(self, logger) {
@@ -23,12 +25,13 @@ pub impl Show for HSL with fn output(self, logger) {
 
 ///|
 /// HSLA color
+#derive(Default, Eq, Compare, Hash, Debug)
 pub struct HSLA {
   hue : UInt32
   saturation : UInt32
   lightness : UInt32
   alpha : UInt32
-} derive(Default, Eq, Compare, Hash, Debug)
+}
 
 ///|
 pub impl Show for HSLA with fn output(self, logger) {
