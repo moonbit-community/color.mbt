@@ -41,10 +41,10 @@ pub fn Color::rgba(
 ///|
 test "rgba" {
   let color = Color::rgba(0x00, 0x10, 0x20, 0x30)
-  inspect(color.red(), content="b'\\x00'")
-  inspect(color.green(), content="b'\\x10'")
-  inspect(color.blue(), content="b'\\x20'")
-  inspect(color.alpha(), content="b'\\x30'")
+  assert_eq(color.red(), b'\x00')
+  assert_eq(color.green(), b'\x10')
+  assert_eq(color.blue(), b'\x20')
+  assert_eq(color.alpha(), b'\x30')
 }
 
 ///|
